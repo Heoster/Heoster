@@ -91,7 +91,7 @@ Always learning. Always building. 🔥
 ## 🛠️ Tech Skills
 
 ```text
-Languages:      JavaScript, TypeScript, Python, HTML/CSS
+Languages:      JavaScript, TypeScript, Python, MySql, HTML/CSS
 Frontend:       React 18, Next.js 14+, Vite, TailwindCSS, GSAP, Three.js
 Backend:        Node.js, Express, Firebase, MongoDB, PostgreSQL
 AI / ML:        LangChain, OpenAI, Groq, Gemini, Claude, Hugging Face,
