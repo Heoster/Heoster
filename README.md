@@ -123,7 +123,7 @@ Tools:          Git, Docker, Linux, VS Code, Vercel, Netlify, Codex, Render
 | **[Codeex Studio / ClassBoard](https://codeex-studio.vercel.app)** | Interactive digital whiteboarding and teaching tool for classroom use and presentations | [Live](https://codeex-studio.vercel.app) |
 
 ### Highlights
-- **SOHAM AI Platform** — multi-provider AI orchestration with 26–35+ models
+- **SOHAM AI Platform** — multi-provider AI orchestration with 10+ models
 - **CODEEX-AI Solutions** — custom AI integrations & smart applications
 - **Personal Portfolio** — interactive 3D + GSAP
 
@@ -144,8 +144,7 @@ Tools:          Git, Docker, Linux, VS Code, Vercel, Netlify, Codex, Render
 - **Full-Stack Development:** specialized models (DeepSeek R1, Claude) for boilerplates, clean React/Next.js components, TypeScript refactors, and rapid API debugging
 - **Authentication & Security:** audit auth flows (JWT, OAuth, sessions), verify authorization middleware edge cases, generate secure validation schemas
 - **SEO Optimization:** structured JSON-LD, optimized metadata (title tags, dynamic OpenGraph cards), semantic HTML, automated sitemaps
-- **Development Workflow:** automated refactoring, inline docs, unit tests, database/storage access optimization
-
+  
 <img src="https://user-images.githubusercontent.com/73097560/115834477-db03d680-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 📊 GitHub Analytics
